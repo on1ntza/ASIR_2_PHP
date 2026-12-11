@@ -5,6 +5,9 @@
     <title>Title</title>
     <?php
         include("./PruebaConexion.php");
+
+//        $datos["ProductName"]= "Nuevo";
+//        CrearRegistro("Asir2_OnintzaAracama", "productos", $datos);
     ?>
 </head>
 <body>
