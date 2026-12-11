@@ -34,13 +34,23 @@
             //recorrer todos los productos y mostrar
             $productos=LeerDatos("ASIR2_OnintzaAracama","select ProductID, ProductName, CategoryId,UnitsInStock from productos where CategoryId='$categoriaSeleccionada'");
 
+            echo "<table>";
+            echo    "<thead>";
+            echo        "<tr>";
+            echo            "<th>Nombre</th>";
+            echo            "<th>Unidades</th>";
+            echo        "</tr>";
+            echo    "</thead>";
+            echo    "<tbody>";
             foreach ($productos as $producto) {
                 //var_dump($producto);
-                    echo "<h2>".$producto["ProductName"]."</h2>";
-                    echo "<h3>".$producto["UnitsInStock"]."</h3>";
-                    echo "<hr/>";
-
+                echo    "<tr>";
+                echo        "<td>".$producto["ProductName"]."</td>";
+                echo        "<td>".$producto["UnitsInStock"]."</td>";
+                echo    "</tr>";
             }
+            echo    "</tbody>";
+            echo "</table>";
         }
     ?>
 
