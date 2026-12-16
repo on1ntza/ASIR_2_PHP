@@ -11,8 +11,10 @@
     <h1>Productos</h1>
     <?php
         $categorias=LeerDatos("ASIR2_OnintzaAracama","select CategoryId, CategoryName from categorias");
-        //var_dump($categorias);
 
+        //var_dump($categorias);
+    $datos["CategoryName"] = "nuevaaa";
+    CrearRegistro("ASIR2_OnintzaAracama","categorias",$datos);
 
     ?>
     <form action="" method="post">

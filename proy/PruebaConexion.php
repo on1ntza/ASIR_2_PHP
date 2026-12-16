@@ -44,45 +44,8 @@ function LeerDatos($bd, $consulta)
     }
     return $items;
 }
-<?php
 
-function AbrirConexion($bd)
-{
-    $servidor = '192.168.37.150\segundo';
-    $usuario = 'onintza';
-    $contrasena = 'seim-2026';
 
-    $opciones = [
-        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-    ];
-
-    return new PDO(
-        "sqlsrv:Server=$servidor;Database=$bd;TrustServerCertificate=true",
-        $usuario,
-        $contrasena,
-        $opciones
-    );
-}
-
-function LeerDatos($bd, $consulta)
-{
-    $items = [];
-
-    try {
-        $conn = AbrirConexion($bd);
-        $stmt = $conn->query($consulta);
-        $items = $stmt->fetchAll();
-
-        $stmt = null;
-        $conn = null;
-    } catch (PDOException $e) {
-        http_response_code(500);
-        error_log($e->getMessage());
-        echo json_encode(['error' => 'Error al consultar la base de datos']);
-    }
-    return $items;
-}
 
 function CrearRegistro($bd, $tabla, $datos)
 {
