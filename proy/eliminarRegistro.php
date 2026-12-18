@@ -6,4 +6,9 @@ $tabla = "categorias";
 $condicion = "CategoryID = 21";
 
 
-EliminarRegistro($bd, $tabla, $condicion);
+$resultado=EliminarRegistro($bd, $tabla, $condicion);
+if ($resultado) {
+    echo "Eliminada correctamente";
+}else{
+    echo "Ocurrio un error";
+}
