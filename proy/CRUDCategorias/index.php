@@ -38,6 +38,14 @@
         <br>
         <input type="submit" value="Insertar">
     </form>
+    <br>
+    <hr>
+    <form action="delete.php" method ="post">
+        <label>ID: <input type="text" name="idCategoria"></label>
+        <br>
+        <br>
+        <input type="submit" value="Eliminar">
+    </form>
 </body>
 </html>
 
