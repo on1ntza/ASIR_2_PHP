@@ -40,11 +40,24 @@
     </form>
     <br>
     <hr>
+    <br>
     <form action="delete.php" method ="post">
         <label>ID: <input type="text" name="idCategoria"></label>
         <br>
         <br>
         <input type="submit" value="Eliminar">
+    </form>
+    <br>
+    <hr>
+    <br>
+    <form action="update.php" method ="post">
+        <label>ID: <input type="text" name="idCategoria"></label>
+        <br>
+        <br>
+        <label>Categoría: <input type="text" name="nombreCategoria"></label>
+        <br>
+        <br>
+        <input type="submit" value="Actualizar">
     </form>
 </body>
 </html>

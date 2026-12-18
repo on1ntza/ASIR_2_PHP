@@ -5,7 +5,7 @@ if (!isset($_POST["idCategoria"])) {
 }
 $id = $_POST['idCategoria'];
 
-//echo $nombre; seguir solo si imprime
+//echo $id; seguir solo si imprime
 include ("Conexion.php");
 $bd = "ASIR2_OnintzaAracama";
 $tabla = "categorias";
