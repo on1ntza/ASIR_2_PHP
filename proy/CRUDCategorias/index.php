@@ -31,12 +31,13 @@
             ?>
         </tbody>
     </table>
-
-<form action="" method ="post">
-
-
-
-</form>
+    <hr><br>
+    <form action="insert.php" method ="post">
+        <label>Categoría: <input type="text" name="nombreCategoria"></label>
+        <br>
+        <br>
+        <input type="submit" value="Insertar">
+    </form>
 </body>
 </html>
 
